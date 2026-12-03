@@ -306,8 +306,8 @@ fn units(app: &mut CadApp, ctx: &egui::Context, open: &mut bool) {
 
 fn about(ctx: &egui::Context, open: &mut bool) {
     let t = Tokens::get();
-    egui::Window::new(crate::tl!("About CADCraft"))
-        .id(egui::Id::new("About CADCraft"))
+    egui::Window::new(crate::tl!("About MonarchCAD"))
+        .id(egui::Id::new("About MonarchCAD"))
         .open(open)
         .default_size(vec2(520.0, 220.0))
         .collapsible(false)

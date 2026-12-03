@@ -376,7 +376,7 @@ fn live_switch_translates_the_shell_without_mutating_drawing_or_automation() {
 fn dialogs_render_in_ukrainian_and_keep_their_source_ids() {
     for (dialog, heading) in [
         ("dsettings", "Налаштування креслення"),
-        ("about", "Про CADCraft"),
+        ("about", "Про MonarchCAD"),
         ("commands", "Довідник команд"),
         ("blocks", "Блоки"),
         ("layers", "Диспетчер властивостей шарів"),
@@ -526,7 +526,7 @@ fn live_czech_switch_preserves_drawing_command_and_saved_choice() {
 fn czech_dialogs_render_with_stable_ids() {
     for (dialog, heading) in [
         ("dsettings", "Nastavení kreslení"),
-        ("about", "O aplikaci CADCraft"),
+        ("about", "O aplikaci MonarchCAD"),
         ("commands", "Přehled příkazů"),
         ("blocks", "Bloky"),
         ("layers", "Správce vlastností hladin"),
@@ -753,7 +753,7 @@ fn korean_dialogs_keep_source_ids() {
     }
     for (dialog, source) in [
         ("dsettings", "Drafting Settings"),
-        ("about", "About CADCraft"),
+        ("about", "About MonarchCAD"),
         ("commands", "Command Reference"),
         ("blocks", "Blocks"),
         ("layers", "Layer Properties Manager"),
@@ -882,7 +882,7 @@ fn live_swedish_switch_preserves_drawing_command_and_saved_choice() {
 fn swedish_dialogs_render_with_stable_ids() {
     for (dialog, heading) in [
         ("dsettings", "Ritinställningar"),
-        ("about", "Om CADCraft"),
+        ("about", "Om MonarchCAD"),
         ("blocks", "Block"),
         ("layers", "Hantera lageregenskaper"),
         ("qselect", "Snabbmarkering"),
@@ -986,7 +986,7 @@ fn live_hungarian_switch_preserves_drawing_command_and_saved_choice() {
 fn hungarian_dialogs_render_with_stable_ids() {
     for (dialog, heading) in [
         ("dsettings", "Rajzolási beállítások"),
-        ("about", "A CADCraft névjegye"),
+        ("about", "A MonarchCAD névjegye"),
         ("blocks", "Blokk"),
         ("layers", "Rétegtulajdonság-kezelő"),
         ("qselect", "Gyorskijelölés"),
@@ -1093,7 +1093,7 @@ fn live_turkish_switch_preserves_drawing_command_and_saved_choice() {
 fn turkish_dialogs_render_with_stable_ids() {
     for (dialog, heading) in [
         ("dsettings", "Çizim Ayarları"),
-        ("about", "CADCraft Hakkında"),
+        ("about", "MonarchCAD Hakkında"),
         ("blocks", "Bloklar"),
         ("layers", "Katman Özellikleri Yöneticisi"),
         ("qselect", "Hızlı Seçim"),

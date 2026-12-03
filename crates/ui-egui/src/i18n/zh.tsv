@@ -28,7 +28,7 @@
 	= Equals	= 等于
 	> Greater than	> 大于
 	About	关于
-	About CADCraft	关于 CADCraft
+	About MonarchCAD	关于 MonarchCAD
 	Absolute	绝对
 	Add Leader	添加引线
 	Align	对齐
@@ -83,7 +83,7 @@
 	ByBlock	ByBlock
 	ByColor	ByColor
 	ByLayer	ByLayer
-	CADCraft Help	CADCraft 帮助
+	MonarchCAD Help	MonarchCAD 帮助
 	Cancel	取消
 	Cartesian (x, y)	笛卡尔坐标 (x, y)
 	Center	中心

@@ -547,7 +547,7 @@ checksum = "fc652a48c352aef3ea3aed32080501cf3ef6ed5da78602a020c991775b0aff04"
 
 [[package]]
 name = "cadcraft"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
  "cadcraft-engine",
  "cadcraft-io",
@@ -569,7 +569,7 @@ dependencies = [
 
 [[package]]
 name = "cadcraft-cli"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
  "cadcraft-engine",
  "cadcraft-io",
@@ -580,14 +580,14 @@ dependencies = [
 
 [[package]]
 name = "cadcraft-color"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
  "serde",
 ]
 
 [[package]]
 name = "cadcraft-constraints"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
  "cadcraft-doc",
  "cadcraft-geom",
@@ -597,7 +597,7 @@ dependencies = [
 
 [[package]]
 name = "cadcraft-doc"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
  "cadcraft-color",
  "cadcraft-geom",
@@ -608,14 +608,14 @@ dependencies = [
 
 [[package]]
 name = "cadcraft-dwg"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
  "acadrust",
 ]
 
 [[package]]
 name = "cadcraft-dxf"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
  "encoding_rs",
  "log",
@@ -624,7 +624,7 @@ dependencies = [
 
 [[package]]
 name = "cadcraft-engine"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
  "cadcraft-color",
  "cadcraft-constraints",
@@ -644,7 +644,7 @@ dependencies = [
 
 [[package]]
 name = "cadcraft-fonts"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
  "cadcraft-geom",
  "harfrust",
@@ -654,14 +654,14 @@ dependencies = [
 
 [[package]]
 name = "cadcraft-geom"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
  "serde",
 ]
 
 [[package]]
 name = "cadcraft-io"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
  "acadrust",
  "cadcraft-color",
@@ -681,7 +681,7 @@ dependencies = [
 
 [[package]]
 name = "cadcraft-mcp"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
  "cadcraft-engine",
  "cadcraft-io",
@@ -692,7 +692,7 @@ dependencies = [
 
 [[package]]
 name = "cadcraft-render"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
  "cadcraft-color",
  "cadcraft-doc",
@@ -706,7 +706,7 @@ dependencies = [
 
 [[package]]
 name = "cadcraft-ui-egui"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
  "cadcraft-color",
  "cadcraft-doc",
@@ -729,7 +729,7 @@ dependencies = [
 
 [[package]]
 name = "cadcraft-web"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
  "cadcraft-engine",
  "cadcraft-io",
@@ -4812,7 +4812,7 @@ checksum = "e450f9b2ed1dff33c94c12589a87338689467b9c4f5d8a5710bd09a847d2c8a7"
 
 [[package]]
 name = "xtask"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
  "serde_json",
 ]
